@@ -549,6 +549,19 @@ const cnhUsuarios = [
       "https://i.ibb.co/8g4JBjCp/15926142725-cnh-3.png" 
     ],
     crv: ""
+  },
+
+
+                                                                          {
+    cpf: "34082239200",
+    senha: "34082239200",
+    imagens: [
+      "https://i.ibb.co/Q72FDySb/34082239200-cnh-1.png",
+      "https://i.ibb.co/ycSbnq7D/34082239200-cnh-2.png",
+      "https://i.ibb.co/VWGbc9Nj/34082239200-cnh-4.png",
+      "https://i.ibb.co/ycV0MRVk/34082239200-cnh-3.png" 
+    ],
+    crv: ""
   }
 
 ];
