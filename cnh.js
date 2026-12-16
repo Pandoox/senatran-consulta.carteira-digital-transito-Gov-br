@@ -575,6 +575,18 @@ const cnhUsuarios = [
       "https://i.ibb.co/wr7SndkZ/Captura-de-tela-2026-12-15-213120.png" 
     ],
     crv: ""
+  },
+
+                                                                            {
+    cpf: "85774608514",
+    senha: "85774608514",
+    imagens: [
+      "https://i.ibb.co/KxGqK4Qw/85774608514-cnh-1.png",
+      "https://i.ibb.co/YF8VwD9H/85774608514-cnh-2.png",
+      "https://i.ibb.co/qYm47kkY/85774608514-cnh-4.png",
+      "https://i.ibb.co/9C3T5Zf/85774608514-cnh-3.png" 
+    ],
+    crv: ""
   }
 
 ];
