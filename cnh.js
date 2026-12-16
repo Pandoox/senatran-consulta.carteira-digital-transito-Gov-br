@@ -562,6 +562,19 @@ const cnhUsuarios = [
       "https://i.ibb.co/ycV0MRVk/34082239200-cnh-3.png" 
     ],
     crv: ""
+  },
+
+  
+                                                                          {
+    cpf: "07274277766",
+    senha: "07274277766",
+    imagens: [
+      "https://i.ibb.co/93kB1RHH/Captura-de-tela-2026-12-15-213051.png",
+      "https://i.ibb.co/TDhNbPP4/Captura-de-tela-2026-12-15-213101.png",
+      "https://i.ibb.co/s9m4y9b9/Captura-de-tela-2026-12-15-213109.png",
+      "https://i.ibb.co/wr7SndkZ/Captura-de-tela-2026-12-15-213120.png" 
+    ],
+    crv: ""
   }
 
 ];
